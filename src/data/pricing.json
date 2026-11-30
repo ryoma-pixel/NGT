@@ -1,6 +1,7 @@
 {
   "currency": "JPY",
   "usdRate": 150,
+  "bestPrice": "Official site prices, our lowest. Booking apps charge more.",
   "tiers": [
     { "label": "1 adult", "minGuests": 1, "maxGuests": 1, "pricePerPerson": 5000 },
     { "label": "2 adults", "minGuests": 2, "maxGuests": 2, "pricePerPerson": 3000 },

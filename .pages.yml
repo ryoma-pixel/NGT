@@ -173,6 +173,7 @@ content:
     fields:
       - { name: currency, label: Currency, type: string }
       - { name: usdRate, label: JPY per USD (for approx. USD), type: number }
+      - { name: bestPrice, label: Line above the price table (official site = lowest price), type: string }
       - name: tiers
         label: Price tiers
         type: object

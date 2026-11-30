@@ -11,6 +11,7 @@ const tiers = tour ? priceTiers(tour) : pricing.tiers;
 const last = tiers.length - 1;
 ---
 <div class:list={['pt', { 'pt--big': big }]}>
+  {pricing.bestPrice && <p class="pt__best-price">{pricing.bestPrice}</p>}
   <table class="pt__table">
     <caption class="visually-hidden">Price by the number of adults in your booking</caption>
     <thead><tr><th scope="col">Adults in your booking</th><th scope="col">Per person</th><th scope="col">Total</th></tr></thead>
@@ -48,6 +49,8 @@ const last = tiers.length - 1;
 </div>
 
 <style>
+  .pt__best-price { margin: 0 0 12px; font-family: var(--mono); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; color: var(--ai); }
+  .pt--big .pt__best-price { font-size: 0.8rem; }
   .pt__table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
   .pt__table thead th { font-family: var(--mono); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-align: left; padding: 0 0.5em 0.6em; border-bottom: 2px solid var(--ai); }
   .pt__table th, .pt__table td { padding: 0.7em 0.5em; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
