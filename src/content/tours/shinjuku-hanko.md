@@ -28,7 +28,7 @@ itinerary:
 - title: Hanko shop & ordering (20 min)
 - title: Customized souvenir stroll (30 min)
 - title: Wrap-up
-bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-LS1ZU
+bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-KWU82
 otaLinks:
 - name: Klook
   url: https://www.klook.com/en-US/activity/227324-ninja-go-tours-tokyo-create-your-own-hanko-a-60-minute-experience/

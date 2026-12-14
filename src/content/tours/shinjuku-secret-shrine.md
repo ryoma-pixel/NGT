@@ -28,7 +28,7 @@ itinerary:
 - title: Golden Gai & Hanazono Shrine (25 min)
 - title: Dismissal (5 min)
 itineraryNote: The tour ends in a restaurant area, so you can head straight to dinner in Shinjuku.
-bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-VZ4LX
+bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-MOCPP
 order: 1
 draft: false
 story:

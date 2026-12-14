@@ -28,7 +28,7 @@ itinerary:
 - title: Kabukicho Tower & modern issues (10 min)
 - title: Wrap-up & nightlife tips (5 min)
 itineraryNote: The tour ends near WARP SHINJUKU, with personal recommendations for bars and restaurants you can visit right after.
-bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-9THS7
+bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-NN05H
 noCostume: true
 outfit: "Out of respect for the neighborhood, your guide wears smart-casual clothing."
 order: 6

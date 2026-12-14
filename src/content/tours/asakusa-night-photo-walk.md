@@ -11,7 +11,7 @@ themes: [Culture, Nightlife, History, Walk]
 durationMinutes: 60
 startTimes: 5:00 PM – 9:00 PM (every 30 minutes)
 bookingDeadline: Reserve by 12:00 PM the day before
-bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-UXZAM
+bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-ORC4Z
 heroImage: "/images/tours/asakusa-night-photo-walk.webp"
 heroAlt: "The giant red lantern of Kaminarimon gate lit up at night in Asakusa"
 meetingPoint:

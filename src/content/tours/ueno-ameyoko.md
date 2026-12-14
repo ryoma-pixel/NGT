@@ -27,7 +27,7 @@ itinerary:
 - title: Ueno Park & shrine etiquette (25 min)
 - title: Wrap-up (10 min)
 itineraryNote: At the end, your guide recommends dinner spots for families and adults so you can keep enjoying Ueno at night.
-bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-HPI5A
+bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-6BBI9
 noCostume: true
 order: 5
 draft: false
