@@ -28,7 +28,7 @@ itinerary:
 - title: Garden design discovery (5 min)
 - title: Wrap-up (10 min)
 itineraryNote: A final stroll around Tamamo Pond. The tour ends inside the garden, so you can stay and enjoy hanami on your own.
-bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-P7QAY
+bookingUrl: https://ars-ninjagoride.triplabo.com/activity/en/LINKTIVITY-RERA2
 order: 7
 draft: false
 story:
