@@ -27,7 +27,7 @@ sources:
   - "https://en.wikipedia.org/wiki/Japanese_superstitions"
 keyword: "kanji for my name"
 generated: true
-draft: true
+draft: false
 ---
 If you are not Japanese, your name is normally written in katakana, the script Japan uses for foreign words and names. There is no official kanji version of a foreign name: a kanji name is a creative choice, made by picking characters for their sound, their meaning or both. That makes it a lovely souvenir, especially on a name seal, as long as you check what the characters really say.
 

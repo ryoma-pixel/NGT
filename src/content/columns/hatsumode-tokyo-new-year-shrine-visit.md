@@ -29,7 +29,7 @@ sources:
   - "http://hanazono-jinja.or.jp/about/about3/"
 keyword: "hatsumode Tokyo"
 generated: true
-draft: true
+draft: false
 ---
 Hatsumode is the first visit of the New Year to a Shinto shrine or a Buddhist temple, made to give thanks for the year just ended and to pray for the one ahead. In Tokyo most people go during the first three days of January, and many go just after midnight on New Year's Eve. Visitors of any background are welcome to join in: all you need is a coin, some patience and a warm coat.
 

@@ -28,7 +28,7 @@ sources:
   - "https://japantoday.com/category/features/lifestyle/busting-one-of-the-biggest-myths-about-the-¥5-coin-and-shrine-offerings-in-japan"
 keyword: "how to pray at a Japanese shrine"
 generated: true
-draft: true
+draft: false
 ---
 To pray at a Japanese shrine, bow once at the torii gate, rinse your hands and mouth at the water basin, drop a coin in the offering box and ring the bell if there is one, then bow twice, clap twice, make your silent prayer and bow once more. That is the whole ritual, and it takes less than a minute. You do not need to be Shinto or speak Japanese to do it.
 

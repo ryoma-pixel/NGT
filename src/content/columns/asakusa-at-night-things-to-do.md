@@ -29,7 +29,7 @@ sources:
   - "https://www.japan-guide.com/e/e3020.html"
 keyword: "Asakusa at night things to do"
 generated: true
-draft: true
+draft: false
 ---
 Asakusa at night is quieter than by day, but plenty is still open after 5 PM. The Senso-ji grounds stay open and are lit up until late, Nakamise's closed shutters turn into a long painted scroll, a free rooftop deck looks out over it all, and Hoppy Street and the riverside keep going into the evening. What closes are the temple's Main Hall, most shops and the Kappabashi kitchen street.
 

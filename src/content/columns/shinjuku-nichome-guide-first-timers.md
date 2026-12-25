@@ -19,7 +19,7 @@ faq:
 sources: ["https://en.wikipedia.org/wiki/Shinjuku_Ni-ch%C5%8Dme", "https://www.nippon.com/en/japan-topics/c05902/shinjuku-tokyo%E2%80%99s-hub-of-diversity-and-sexuality.html", "https://roadsandkingdoms.com/2018/journals-sugar-boy-yuki-tokyo", "https://www.timeout.com/tokyo/lgbt/new-sazae-a-classic-tokyo-gay-bar", "https://nightlifetokyo.com/en/tokyo/guides/lgbtq-nightlife-tokyo-ni-chome", "https://japan-experience.com/all-about-japan/tokyo/nightlife/nichome", "https://www.japan.travel/en/responsible-travel-guide/features/responsible-photography/", "https://turn-project.com/en/about/who/community-center-akta/", "https://pride.tokyo/en/about", "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-905/"]
 keyword: "Shinjuku Ni-chome guide for first-timers"
 generated: true
-draft: true
+draft: false
 ---
 Shinjuku Ni-chome (also written Nichome or 2-chome) is Tokyo's best-known LGBTQ+ neighbourhood: a few blocks of small bars, cafés and clubs just east of Shinjuku Station. First-timers of any identity, allies included, are generally welcome. The key is to come as a guest, not a sightseer: respect who each bar is for, ask before you take photos, and let the community set the tone.
 

@@ -29,7 +29,7 @@ sources:
   - "https://jw-webmagazine.com/tips/omikuji/"
 keyword: "how to draw omikuji fortune"
 generated: true
-draft: true
+draft: false
 ---
 To draw an omikuji fortune, pray at the main hall first, then make a small coin offering at the omikuji stand. At Senso-ji in Asakusa you shake a box until a numbered stick slides out, and take your slip from the drawer with that number. Read it, keep it if it is good, and tie it at the rack provided if it is bad.
 

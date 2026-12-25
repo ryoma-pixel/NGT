@@ -29,7 +29,7 @@ sources:
   - "https://www.fushimi.or.jp/sake_guide/trivia"
 keyword: "sake for beginners Tokyo"
 generated: true
-draft: true
+draft: false
 ---
 If you are new to sake in Tokyo, you only need a handful of words: the type (junmai, ginjo), the temperature (cold or warm), the size (one go is about 180 ml) and one useful question, "Osusume wa nan desu ka?" ("What do you recommend?"). For a first glass, a chilled junmai ginjo is a gentle place to start. Sip slowly and drink water alongside it.
 

@@ -28,7 +28,7 @@ sources:
   - "https://byfood.com/blog/culture/basic-japanese-phrases-for-dining-out"
 keyword: "izakaya ordering phrases"
 generated: true
-draft: true
+draft: false
 ---
 You can order a whole night at an izakaya with about ten short Japanese phrases: one to say how many you are, one to call staff, a few to order drinks and food, and two to pay and say thank you. Each is listed below with Japanese script, romaji and a simple pronunciation hint. Staff in busy places are used to short, simple requests, so a friendly "sumimasen" and a pointed finger already go a long way.
 
