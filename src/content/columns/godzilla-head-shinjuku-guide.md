@@ -1,7 +1,7 @@
 ---
 title: "[Godzilla Head, Shinjuku] Where to See It and What Is on That Street"
 description: "The Godzilla Head sits on the 8th floor of the Shinjuku Toho Building in Kabukicho. How to find it, the best free views, and what to see nearby."
-publishedAt: "2026-10-16"
+publishedAt: "2026-12-25"
 area: "Shinjuku"
 heroImage: "/images/tours/goldengai-nightlife/gallery-6.webp"
 relatedTours: ["shinjuku-secret-shrine", "goldengai-nightlife"]
@@ -9,7 +9,7 @@ faq:
   - q: "Where exactly is the Godzilla Head in Shinjuku?"
     a: "It sits on the 8th-floor terrace of the Shinjuku Toho Building in Kabukicho, north-east of Shinjuku Station. From the JR East Exit, cross Yasukuni-dori and look straight up Kabukicho Central Road."
   - q: "Is it free to see the Godzilla Head?"
-    a: "Yes. You can see it clearly from the street at no cost. Getting close on the terrace has depended on the Hotel Gracery Shinjuku's rules, which have changed over the years, so check with the hotel first."
+    a: "Yes. You can see it clearly from the street at no cost. Entry to the terrace itself, run by the Hotel Gracery Shinjuku, has been suspended since November 2023, so check with the hotel before you plan to get close."
   - q: "Does the Godzilla Head roar?"
     a: "Yes, the head has a short show with lights, sound and smoke at set times. Guides list different schedules, so ask the hotel or check its official site for the current times."
   - q: "How big is the Godzilla Head?"
@@ -25,7 +25,7 @@ sources:
   - "https://gigazine.net/gsc_news/en/20150410-shinjuku-godzilla"
   - "https://soranews24.com/2015/03/05/godzilla-appears-in-the-tokyo-skyline-atop-new-shinjuku-skyscraper-%E3%80%90photos%E3%80%91/amp/"
   - "https://www.animenewsnetwork.com/interest/2015-05-30/godzilla-shin-chan-get-official-japan-residency-papers/.88703"
-  - "https://www.kanpai-japan.com/tokyo/godzilla-head-shinjuku"
+  - "https://www.timeout.com/tokyo/news/heres-how-you-can-see-the-godzilla-in-shinjuku-up-close-072723"
   - "https://soranews24.com/2023/04/18/the-new-tokyu-kabukicho-tower-is-packed-with-entertainment-food-and-drinks-with-one-caveat/amp/"
 keyword: "Godzilla head Shinjuku"
 generated: true
@@ -43,7 +43,7 @@ Here is how to find the best view, what the head actually is, and what else is o
 
 **【The basics】** The head is a life-sized model about 12 metres tall, based on the Godzilla of the early 1990s films. It was unveiled in April 2015, when the Shinjuku Toho Building opened. Toho is the film studio that created Godzilla in 1954.
 
-**【Why here?】** The building stands on the site of the former Shinjuku Koma Theater and Shinjuku Toho Hall, long a symbol of Kabukicho. When it opened, it was the first building over 100 metres tall in the Shinjuku East Exit area. The head sits at roughly the height of the full-sized Godzilla of the early films, so from the street it looks as if the whole monster is standing behind the building.
+**【Why here?】** The building stands on the site of the former Shinjuku Koma Theater and Shinjuku Toho Kaikan, long a symbol of Kabukicho. When it opened, it was the first building over 100 metres tall in the Shinjuku East Exit area. The head sits at roughly the height of the full-sized Godzilla of the early films, so from the street it looks as if the whole monster is standing behind the building.
 
 **【An official resident】** In 2015 Shinjuku ward gave Godzilla a special residency certificate and named it a tourism ambassador, to help bring visitors to Kabukicho.
 
@@ -61,15 +61,13 @@ From JR Shinjuku Station it is about a 9-minute walk. **Seibu-Shinjuku Station**
 
 ## ③ The best free views, and the terrace question
 
-![The red Kabukicho Ichibangai arch above a busy street](/images/tours/shinjuku-secret-shrine/story-1.webp)
-
 **【Free views from the street】**
 
 - **Yasukuni-dori, at the foot of Central Road.** The classic shot: the head straight ahead, above the street.
 - **Central Road itself.** As you walk closer, the head looms higher and the cinema signs fill the lower half of your frame.
 - **In front of the building.** Step back across the small square and tilt your phone up for the dramatic low angle.
 
-**【Getting close on the terrace】** The head stands on an outdoor terrace connected to the Hotel Gracery Shinjuku, which occupies the upper floors. In the past, hotel guests and customers of the hotel's café could go out on the terrace. Several travel guides reported that access was closed for a time for safety reasons, and the rules have changed more than once. Check the hotel's official site or ask at the front desk before you plan around it.
+**【Getting close on the terrace】** The head stands on an outdoor terrace connected to the Hotel Gracery Shinjuku, which occupies the upper floors. In the past, hotel guests and customers of the hotel's café could go out on the terrace, but a hotel notice in November 2023 suspended entry for the time being, and we could not find news of it reopening. Check the hotel's official site or ask at the front desk before you plan around it.
 
 **【Staying the night】** The hotel offers Godzilla-themed rooms and rooms with a view of the head. Room types change, so check the hotel's official booking page.
 
@@ -99,8 +97,6 @@ You are standing in the middle of Kabukicho, so there is plenty within a short w
 ![A Ninja guide with a lantern in a tunnel of red torii gates](/images/tours/shinjuku-secret-shrine/story-2.webp)
 
 **【A quieter side】** A short walk east, Golden Gai's narrow lanes of tiny bars and the grounds of Hanazono Shrine feel like a different city from the neon of Central Road.
-
-![The glowing Golden Gai sign at the entrance to the alleys at night](/images/tours/goldengai-nightlife/story-1.webp)![Colorful bar signboards crowding a narrow Golden Gai alley](/images/tours/goldengai-nightlife/story-2.webp)
 
 ## ⑥ Three tips for a relaxed visit
 

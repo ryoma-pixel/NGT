@@ -1,7 +1,7 @@
 ---
 title: "[Kappabashi] Food Sample Replicas: Why Japan Shows Plastic Food"
 description: "Why Japanese restaurants display plastic food, how the replicas began, and where in Kappabashi to buy a food sample souvenir or try making your own."
-publishedAt: "2026-10-21"
+publishedAt: "2026-12-25"
 area: "Asakusa"
 heroImage: "/images/tours/asakusa-kappabashi-knife-tour/gallery-2.webp"
 relatedTours: ["asakusa-kappabashi-knife-tour"]
@@ -11,7 +11,7 @@ faq:
   - q: "Where can I buy food sample replicas in Tokyo?"
     a: "Kappabashi Dougu Street, Tokyo's kitchen-supply street between Ueno and Asakusa, has several specialist food sample shops. Alongside full-size dishes for restaurants, they sell small souvenirs such as key rings, magnets and phone accessories."
   - q: "Can I make my own fake food in Kappabashi?"
-    a: "Yes. Ganso Shokuhin Sample-ya in Kappabashi runs a short hands-on class where you make wax tempura and a lettuce leaf. Booking ahead is recommended, and the class is taught in Japanese, so check the current times and fee on the official site."
+    a: "Yes. Ganso Shokuhin Sample-ya in Kappabashi runs a short hands-on class where you make wax tempura and a lettuce leaf. Reservations are required through the official site, and the instructor speaks only basic English, so check the current times and fee there before you go."
   - q: "Are food samples made of plastic?"
     a: "Today they are mostly made of plastic resin, often cast in moulds and finished by hand. The earliest models were made of wax, which melted and faded more easily."
   - q: "Are Kappabashi shops open on Sundays?"
@@ -21,7 +21,7 @@ sources:
   - "https://www.sanbo.metro.tokyo.lg.jp/taito/language/eng/"
   - "https://www.ganso-sample.com/en/shop/"
   - "https://www.gltjp.com/en/directory/item/14296/"
-  - "https://jw-webmagazine.com/tips/food-sample-workshops-in-tokyo-osaka/"
+  - "https://www.ganso-sample.com/en/shop/kappabashi/experience"
   - "https://en.wikipedia.org/wiki/Takizo_Iwasaki"
   - "https://www.tofugu.com/japan/sampuru/"
   - "https://www.magical-trip.com/media/shop-unique-goods-food-sample-store-maizuru/"
@@ -55,7 +55,7 @@ Real food on display spoils quickly. A well-made replica keeps its look for year
 
 ## ② Wax, an omelette and a disputed origin story
 
-The invention is usually credited to Takizo Iwasaki, who is said to have made a wax model of omurice (omelette over rice) in 1932. He came from Gujo Hachiman in Gifu Prefecture and founded the company now called Iwasaki Mokei Seizo, which is widely described as Japan's largest maker of food samples.
+The invention is usually credited to Takizo Iwasaki, who is said to have made a wax model of omurice (omelette over rice) in 1932. He came from Gujo Hachiman in Gifu Prefecture and founded the business that grew into today's Iwasaki Group, widely described as Japan's largest maker of food samples.
 
 The story is not as tidy as it sounds. Other accounts point to earlier models in Kyoto around 1917, and department store cafeterias in the 1920s already used simple food models to show their dishes. What most sources agree on is the timing: as Western-style dishes spread in Japan in the early 20th century, restaurants needed a way to show customers food they had never seen.
 
@@ -100,8 +100,8 @@ At Ganso Shokuhin Sample-ya (3-7-6 Nishi-Asakusa), you can make your own replica
 
 **【Before you go】**
 
-- The class is taught in Japanese, but the steps are shown by hand, so it is easy to follow.
-- Booking ahead is recommended. Some guides say you can join on the day if there is space, others say reservations are required.
+- The instructor explains in Japanese with basic English, and the steps are shown by hand, so it is easy to follow.
+- Reservations are required: book online on the official site before you go.
 - Times, the fee and the minimum age can change. Check the official site before you plan your day.
 
 ## ⑥ When to go: weekdays win

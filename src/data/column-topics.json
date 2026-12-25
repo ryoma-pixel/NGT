@@ -31,6 +31,7 @@
     { "keyword": "hatsumode Tokyo", "angle": "Hatsumode for visitors: when to go, what to expect, how to pray with a line behind you, famous vs neighbourhood shrines", "area": "Shinjuku", "relatedTours": ["shinjuku-secret-shrine", "asakusa-night-photo-walk"], "slug": "hatsumode-tokyo-new-year-shrine-visit", "date": "2026-11-06" },
     { "keyword": "izakaya ordering phrases", "angle": "Ten Japanese phrases that make ordering at an izakaya easy, with pronunciation", "area": "Ueno", "relatedTours": ["ueno-ameyoko", "goldengai-nightlife"], "slug": "izakaya-ordering-phrases-japanese", "date": "2026-11-20" },
     { "keyword": "sake for beginners Tokyo", "angle": "How to order sake at a bar: the few words you need and what to try first", "area": "Shinjuku", "relatedTours": ["goldengai-nightlife"], "slug": "sake-for-beginners-tokyo", "date": "2026-11-20" },
-    { "keyword": "Ueno in autumn", "angle": "Autumn in Ueno: leaves, museums, market food, and an easy half-day plan", "area": "Ueno", "relatedTours": ["ueno-ameyoko"], "slug": "ueno-in-autumn-guide", "date": "2026-11-20" }
+    { "keyword": "Ueno in autumn", "angle": "Autumn in Ueno: leaves, museums, market food, and an easy half-day plan", "area": "Ueno", "relatedTours": ["ueno-ameyoko"], "slug": "ueno-in-autumn-guide", "date": "2026-11-20" },
+    { "keyword": "Ueno in winter", "angle": "Winter in Ueno: winter peonies, Shinobazu Pond birds, New Year customs and closures, Ameyoko's year-end rush, plum blossoms", "area": "Ueno", "relatedTours": ["ueno-ameyoko"], "slug": "ueno-in-winter-guide", "date": "2026-12-25" }
   ]
 }

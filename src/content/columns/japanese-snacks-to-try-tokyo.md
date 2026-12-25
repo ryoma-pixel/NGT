@@ -1,7 +1,7 @@
 ---
 title: "[Tokyo Snacks] Japanese Snacks to Try and Where to Find Them in Tokyo"
 description: "A tasting list of classic Japanese snacks to try in Tokyo, from senbei and Pocky to Kit Kat flavours and dagashi, plus where to buy them in Ueno and beyond."
-publishedAt: "2026-10-07"
+publishedAt: "2026-12-25"
 area: "Ueno"
 heroImage: "/images/tours/ueno-ameyoko/gallery-2.webp"
 relatedTours: ["ueno-ameyoko"]
@@ -24,6 +24,7 @@ sources:
   - "https://www.gltjp.com/en/directory/item/14629/"
   - "https://www.gltjp.com/en/directory/item/14316/"
   - "https://www.gotokyo.org/en/new-and-now/new-and-trending/230410/topics.html"
+  - "https://www.japantimes.co.jp/business/2024/09/25/companies/umaibo-price-hike-second-time/"
 keyword: "Japanese snacks to try in Tokyo"
 generated: true
 draft: true
@@ -35,8 +36,6 @@ Walk into a Japanese snack aisle for the first time and it is a little overwhelm
 This list sorts the classics by type, so you know what you are picking up, and then shows where in Tokyo to buy them.
 
 ## ① Rice crackers: the salty side of Japan
-
-![Busy Ameyoko market lanes](/images/tours/ueno-ameyoko/gallery-2.webp)
 
 **【What are they?】** Japanese rice crackers are older than any chocolate bar on this list. They are thought to have come from China many centuries ago, and today they fill entire shelves in Japanese supermarkets.
 
@@ -58,11 +57,11 @@ This list sorts the classics by type, so you know what you are picking up, and t
 
 ![A vendor holding up snacks at a Tataki-uri street auction](/images/tours/ueno-ameyoko/story-2.webp)
 
-**【What are dagashi?】** Dagashi are cheap snacks and sweets made for children, the Japanese version of penny candy. The name roughly means "humble sweets". They became popular in the hard years around World War II, when shops selling them spread across Japan's neighbourhoods.
+**【What are dagashi?】** Dagashi are cheap snacks and sweets made for children, the Japanese version of penny candy. The name roughly means "humble sweets". Cheap sweets like these go back to the Edo period, but many of today's classics, and the small neighbourhood shops that sell them, spread in the decades after World War II.
 
 **【What to pick up】**
 
-- **Umaibo**: a puffed corn stick that comes in many sweet and savoury flavours, from cheese to corn soup. It sold for just ¥10 for decades, and its first price rise came in 2022. Check the label for today's price.
+- **Umaibo**: a puffed corn stick that comes in many sweet and savoury flavours, from cheese to corn soup. It sold for just ¥10 for decades, then rose to ¥12 in 2022 and ¥15 in 2024. Check the label for today's price.
 - Ramune-flavoured candies that taste like the Japanese lemonade soda
 - Milk candies and small caramels
 - Fruit gummies and sour chews

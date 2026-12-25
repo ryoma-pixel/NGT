@@ -1,7 +1,7 @@
 ---
 title: "[Shinjuku Station Exits] Which Exit to Use and Where to Meet"
 description: "Shinjuku Station exits made simple: East for Kabukicho and Golden Gai, West for the skyscrapers, South and New South for Busta Shinjuku, plus easy meeting spots."
-publishedAt: "2026-10-19"
+publishedAt: "2026-12-25"
 area: "Shinjuku"
 heroImage: "/images/tours/shinjuku-secret-shrine/gallery-6.webp"
 relatedTours: ["goldengai-nightlife", "shinjuku-hanko"]
@@ -90,8 +90,6 @@ The classic answer used to be "in front of Alta", the building with the big scre
 
 ## ⑥ Five habits that keep you from getting lost
 
-![A shop front on a Shinjuku shopping street](/images/tours/shinjuku-hanko/gallery-7.webp)
-
 1. **Decide your exit before you leave the platform.** Exit signs start on the platform, and the right staircase saves you a long walk.
 2. **Follow the yellow exit signs.** Look for the exit name, not just the direction of a street.
 3. **Check which railway you are on.** A JR exit is reached through JR gates. If you are on the subway, look for its own exit numbers.
@@ -100,6 +98,6 @@ The classic answer used to be "in front of Alta", the building with the big scre
 
 ## Explore it with a local
 
-![Two guests and the Ninja guide in a narrow Shinjuku alley at night](/images/tours/goldengai-nightlife/gallery-2.webp)
+![Guests posing with their Ninja guide under Kabukicho neon](/images/tours/goldengai-nightlife/story-4.webp)
 
 Once you are out of the station, Shinjuku gets much friendlier. On our [Golden Gai night walk](/tour/goldengai-nightlife) you meet your guide right outside the JR East Exit and head straight for Hanazono Shrine and the tiny bars, and the [hanko seal tour](/tour/shinjuku-hanko) starts under the Busta Shinjuku sign on the south side.
