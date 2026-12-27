@@ -1,7 +1,6 @@
 {
   "_note": "Queue for the daily column generator (scripts/generate-column.ts). The first item in 'queue' is written next and then moved to 'done'. Add, remove or reorder freely. When the queue is empty the generator picks a topic itself.",
   "queue": [
-    { "keyword": "hanami etiquette cherry blossom", "angle": "Rules and manners for cherry blossom viewing in Tokyo parks, including Shinjuku Gyoen's own rules", "area": "Shinjuku", "relatedTours": ["shinjuku-gyoen-sakura"] },
     { "keyword": "when is cherry blossom season in Tokyo", "angle": "How to plan a spring trip around the bloom: typical timing, how forecasts work, backup plans", "area": "Shinjuku", "relatedTours": ["shinjuku-gyoen-sakura"] },
     { "keyword": "real ninja history", "angle": "Who the ninja really were versus the pop-culture image, and where to feel that history in Tokyo", "area": "Shinjuku", "relatedTours": ["shinjuku-secret-shrine", "goldengai-nightlife"] },
     { "keyword": "Tokyo walking tour or self-guided", "angle": "An honest comparison: when a guide is worth it, when to explore alone", "area": "Shinjuku", "relatedTours": ["shinjuku-secret-shrine", "ueno-ameyoko", "asakusa-kappabashi-knife-tour"] },
@@ -32,6 +31,7 @@
     { "keyword": "izakaya ordering phrases", "angle": "Ten Japanese phrases that make ordering at an izakaya easy, with pronunciation", "area": "Ueno", "relatedTours": ["ueno-ameyoko", "goldengai-nightlife"], "slug": "izakaya-ordering-phrases-japanese", "date": "2026-11-20" },
     { "keyword": "sake for beginners Tokyo", "angle": "How to order sake at a bar: the few words you need and what to try first", "area": "Shinjuku", "relatedTours": ["goldengai-nightlife"], "slug": "sake-for-beginners-tokyo", "date": "2026-11-20" },
     { "keyword": "Ueno in autumn", "angle": "Autumn in Ueno: leaves, museums, market food, and an easy half-day plan", "area": "Ueno", "relatedTours": ["ueno-ameyoko"], "slug": "ueno-in-autumn-guide", "date": "2026-11-20" },
-    { "keyword": "Ueno in winter", "angle": "Winter in Ueno: winter peonies, Shinobazu Pond birds, New Year customs and closures, Ameyoko's year-end rush, plum blossoms", "area": "Ueno", "relatedTours": ["ueno-ameyoko"], "slug": "ueno-in-winter-guide", "date": "2026-12-25" }
+    { "keyword": "Ueno in winter", "angle": "Winter in Ueno: winter peonies, Shinobazu Pond birds, New Year customs and closures, Ameyoko's year-end rush, plum blossoms", "area": "Ueno", "relatedTours": ["ueno-ameyoko"], "slug": "ueno-in-winter-guide", "date": "2026-12-25" },
+    { "keyword": "hanami etiquette cherry blossom", "angle": "Rules and manners for cherry blossom viewing in Tokyo parks, including Shinjuku Gyoen's own rules", "area": "Shinjuku", "relatedTours": ["shinjuku-gyoen-sakura"], "slug": "hanami-etiquette-cherry-blossom-tokyo", "date": "2026-12-28" }
   ]
 }
