@@ -99,7 +99,7 @@ Shinjuku Gyoen is a national garden run by Japan's Ministry of the Environment, 
 - Do not photograph other groups' picnics up close without asking.
 - Leave the tripod at home where it is banned, and never fly a drone in a park unless it is clearly allowed.
 
-## ⑦ Explore it with a local
+## Explore it with a local
 
 ![Guests and the Ninja guide under cherry blossoms](/images/tours/shinjuku-gyoen-sakura/gallery-4.webp)
 
